@@ -1,0 +1,21 @@
+{
+  "name": "ctb-cmf-box-scanner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scan LEGO Collectible Minifigures boxes with your camera and see which figure is inside, with the CompareTheBricks Developer API.",
+  "scripts": {
+    "dev": "vite",
+    "dev:phone": "vite --mode phone --host"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zxing-wasm": "^3.1.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
